@@ -1,0 +1,2 @@
+# Magic
+Project Studying Program
